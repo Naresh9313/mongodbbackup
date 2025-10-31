@@ -1,0 +1,23 @@
+[
+  {
+    "_id": "68da181c03ac9559ca24aec1",
+    "username": "Narehs",
+    "email": "naresh@gmail.com",
+    "mobileNo": "90909090909",
+    "password": "$2a$10$CmvkUsFSxpLTU/ETgJ0TFeVlebJqNWH.cNBk04QP3gKTzxtqwwI1.",
+    "role": "user",
+    "loginStatus": "offline",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "n",
+    "deviceInfo": {
+      "deviceType": "mobile",
+      "os": "Android 13",
+      "browser": "Chrome",
+      "ipAddress": "192.168.1.1"
+    },
+    "createdAt": "2025-09-29T05:24:44.178Z",
+    "updatedAt": "2025-09-29T05:32:44.637Z",
+    "__v": 0
+  }
+]

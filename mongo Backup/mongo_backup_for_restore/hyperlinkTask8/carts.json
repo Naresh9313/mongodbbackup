@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "68d926d5575f4c061fb79dca",
+    "user": "68d4b91c98e689b31ce4bee1",
+    "products": [],
+    "total": 0,
+    "createdAt": "2025-09-28T12:15:17.998Z",
+    "updatedAt": "2025-09-28T12:35:22.792Z",
+    "__v": 3
+  },
+  {
+    "_id": "68da0316b94de0932f4c6eaf",
+    "user": "68da01858b1f47f35f64b541",
+    "products": [],
+    "total": 0,
+    "createdAt": "2025-09-29T03:55:02.617Z",
+    "updatedAt": "2025-09-29T04:02:58.651Z",
+    "__v": 3
+  }
+]

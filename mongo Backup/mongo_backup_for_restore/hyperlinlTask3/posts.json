@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "68d7545599de6fe60a73ed4e",
+    "user_id": "68d7543a99de6fe60a73ed4a",
+    "title": "My First Postttttttttttt",
+    "content": "This is the content of the first post",
+    "status": "Published",
+    "likes": [],
+    "dislikes": [],
+    "is_deleted": false,
+    "createdAt": "2025-09-27T03:04:53.531Z",
+    "updatedAt": "2025-09-27T03:04:53.531Z",
+    "__v": 0
+  },
+  {
+    "_id": "68d7550299de6fe60a73ed59",
+    "user_id": "68d7547f99de6fe60a73ed50",
+    "title": "My Second Postttttttttttt",
+    "content": "This is the content of the first post",
+    "status": "Published",
+    "likes": [
+      "68d7547f99de6fe60a73ed50"
+    ],
+    "dislikes": [],
+    "is_deleted": false,
+    "createdAt": "2025-09-27T03:07:46.843Z",
+    "updatedAt": "2025-09-27T03:17:01.643Z",
+    "__v": 4
+  }
+]

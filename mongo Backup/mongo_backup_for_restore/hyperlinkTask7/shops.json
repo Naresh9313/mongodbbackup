@@ -1,0 +1,54 @@
+[
+  {
+    "_id": "68da5b93f1a9bb40bfa39cac",
+    "name": "Chef's Delight",
+    "address": "123 Main Street",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "imageUrl": "https://example.com/chef-shop.png",
+    "isActive": true,
+    "createdAt": "2025-09-29T10:12:35.073Z",
+    "updatedAt": "2025-09-29T10:12:35.073Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da6b79146a70eb807b7326",
+    "name": "Chef's Delight",
+    "address": "Thaltej,Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "imageUrl": "naresh.jpg",
+    "isActive": true,
+    "createdAt": "2025-09-29T11:20:25.440Z",
+    "updatedAt": "2025-09-29T11:20:25.440Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da6f8f2fc509dd75ffc7b3",
+    "name": "Chef's Delight",
+    "address": "Thaltej,Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "imageUrl": "naresh.jpg",
+    "isActive": true,
+    "createdAt": "2025-09-29T11:37:51.744Z",
+    "updatedAt": "2025-09-29T11:37:51.744Z",
+    "__v": 0
+  },
+  {
+    "_id": "68db51824a451f3f9799188c",
+    "name": "Naresh's Updated Shop",
+    "address": "456 Nehru Nagar",
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "chef": "68db51424a451f3f97991888",
+    "imageUrl": "https://cdn.example.com/shop.png",
+    "isActive": true,
+    "createdAt": "2025-09-30T03:41:54.529Z",
+    "updatedAt": "2025-09-30T03:51:46.692Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "68d7576c7b1e3b4ef4b60b05",
+    "post_id": "68d7550299de6fe60a73ed59",
+    "user_id": "68d7547f99de6fe60a73ed50",
+    "text": "hello",
+    "is_deleted": false,
+    "createdAt": "2025-09-27T03:18:04.923Z",
+    "updatedAt": "2025-09-27T03:18:04.923Z",
+    "__v": 0
+  }
+]

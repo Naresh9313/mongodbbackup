@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "68d7543a99de6fe60a73ed4a",
+    "name": "Jatin Prajapati",
+    "email": "jatin1234@gmail.com",
+    "password": "$2b$10$tVWPPf4py8acuq/QjTRSgulS1cPXzBK.kifctmh43iqZCkzNg7732",
+    "phone_no": "9090909090",
+    "address": "ahme",
+    "gender": "male",
+    "company_name": "hyperlink",
+    "status": "Active",
+    "is_deleted": false,
+    "createdAt": "2025-09-27T03:04:26.890Z",
+    "updatedAt": "2025-09-27T03:04:26.890Z",
+    "__v": 0
+  },
+  {
+    "_id": "68d7547f99de6fe60a73ed50",
+    "name": "Naresh Prajapati",
+    "email": "Naresh1234@gmail.com",
+    "password": "$2b$10$tQ88oEUDiYCsqV5FfoROaOPsSU8vZhK78f2/4lhf9uzs5kw89TsQy",
+    "phone_no": "9898989898",
+    "address": "ahmedabad",
+    "gender": "male",
+    "company_name": "hyperlink infosystem",
+    "status": "Active",
+    "is_deleted": false,
+    "createdAt": "2025-09-27T03:05:35.309Z",
+    "updatedAt": "2025-09-27T03:05:35.309Z",
+    "__v": 0
+  }
+]

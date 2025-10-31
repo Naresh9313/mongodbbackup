@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "68d91097708b11d90bac05f2",
+    "name": "Amul",
+    "logoUrl": "amul.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.843Z",
+    "updatedAt": "2025-09-28T10:40:23.843Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05f3",
+    "name": "Nestle",
+    "logoUrl": "nestle.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.843Z",
+    "updatedAt": "2025-09-28T10:40:23.843Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05f4",
+    "name": "Pepsi",
+    "logoUrl": "pepsi.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.843Z",
+    "updatedAt": "2025-09-28T10:40:23.843Z"
+  }
+]

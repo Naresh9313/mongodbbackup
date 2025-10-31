@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "68da558cf1a9bb40bfa39c6f",
+    "name": "Pizza",
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "imageUrl": "https://example.com/images/Pizza.png",
+    "createdAt": "2025-09-29T09:46:52.008Z",
+    "updatedAt": "2025-09-29T09:47:34.710Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da55bef1a9bb40bfa39c74",
+    "name": "Snacks",
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "imageUrl": "https://example.com/images/Snacks.png",
+    "createdAt": "2025-09-29T09:47:42.444Z",
+    "updatedAt": "2025-09-29T09:47:42.444Z",
+    "__v": 0
+  },
+  {
+    "_id": "68db526b8b1c1b1923087301",
+    "name": "Snacks",
+    "chef": "68db51424a451f3f97991888",
+    "imageUrl": "https://example.com/images/Snacks.png",
+    "createdAt": "2025-09-30T03:45:47.389Z",
+    "updatedAt": "2025-09-30T03:45:47.389Z",
+    "__v": 0
+  },
+  {
+    "_id": "68db52798b1c1b1923087303",
+    "name": "Pizza",
+    "chef": "68db51424a451f3f97991888",
+    "imageUrl": "https://example.com/images/Pizza.png",
+    "createdAt": "2025-09-30T03:46:01.650Z",
+    "updatedAt": "2025-09-30T03:48:35.703Z",
+    "__v": 0
+  }
+]

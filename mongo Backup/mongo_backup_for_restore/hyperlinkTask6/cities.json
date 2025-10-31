@@ -1,0 +1,242 @@
+[
+  {
+    "_id": "68d7ce98ecf5a501376c1423",
+    "name": "Ahmedabad",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1424",
+    "name": "Surat",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1425",
+    "name": "Vadodara",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1426",
+    "name": "Rajkot",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1427",
+    "name": "Bhavnagar",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1428",
+    "name": "Jamnagar",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1429",
+    "name": "Junagadh",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142a",
+    "name": "Gandhinagar",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142b",
+    "name": "Anand",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142c",
+    "name": "Navsari",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142d",
+    "name": "Bharuch",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142e",
+    "name": "Porbandar",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c142f",
+    "name": "Morbi",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1430",
+    "name": "Nadiad",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1431",
+    "name": "Surendranagar",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1432",
+    "name": "Veraval",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1433",
+    "name": "Godhra",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1434",
+    "name": "Valsad",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1435",
+    "name": "Dahod",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1436",
+    "name": "Palanpur",
+    "state": "68d7ce98ecf5a501376c141f",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1437",
+    "name": "Mumbai",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1438",
+    "name": "Pune",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1439",
+    "name": "Nagpur",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143a",
+    "name": "Thane",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143b",
+    "name": "Nashik",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143c",
+    "name": "Aurangabad",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143d",
+    "name": "Solapur",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143e",
+    "name": "Amravati",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c143f",
+    "name": "Kolhapur",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1440",
+    "name": "Jalgaon",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1441",
+    "name": "Akola",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1442",
+    "name": "Latur",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1443",
+    "name": "Dhule",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1444",
+    "name": "Ahmednagar",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1445",
+    "name": "Chandrapur",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1446",
+    "name": "Parbhani",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1447",
+    "name": "Ichalkaranji",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1448",
+    "name": "Nanded",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c1449",
+    "name": "Sangli",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  },
+  {
+    "_id": "68d7ce98ecf5a501376c144a",
+    "name": "Bhiwandi",
+    "state": "68d7ce98ecf5a501376c1421",
+    "__v": 0
+  }
+]

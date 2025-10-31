@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "68d91097708b11d90bac05ee",
+    "name": "Fruits",
+    "imageUrl": "fruits.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.798Z",
+    "updatedAt": "2025-09-28T10:40:23.798Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05ef",
+    "name": "Vegetables",
+    "imageUrl": "vegetables.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.800Z",
+    "updatedAt": "2025-09-28T10:40:23.800Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05f0",
+    "name": "Beverages",
+    "imageUrl": "beverages.png",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.800Z",
+    "updatedAt": "2025-09-28T10:40:23.800Z"
+  }
+]

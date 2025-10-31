@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "6770b1f561de1f52ac71784f",
+    "name": "admin",
+    "email": "admin@gmail.com",
+    "password": "$2b$10$gO6Y0Cy63FnF2BQ1ftr06ej6mN4ZQfmtP.7q1jn5HTNcYAnu1rpUC",
+    "phone": "7894561232",
+    "address": "Ahem",
+    "answer": "cricket",
+    "role": 1,
+    "createdAt": "2024-12-29T02:20:37.377Z",
+    "updatedAt": "2024-12-29T02:20:37.377Z",
+    "__v": 0
+  },
+  {
+    "_id": "6780bda58e8a2663454f4c7f",
+    "name": "Naresh Prajapati",
+    "email": "naresh5926@gmail.com",
+    "password": "$2b$10$bTWu8P9s/nnIUdUj0FzHYO.W5jbCp8lcgdG1Vub9X8Yjk/nF8182q",
+    "phone": "9313198847",
+    "address": "Ahem",
+    "answer": "cricket",
+    "role": 0,
+    "createdAt": "2025-01-10T06:26:45.161Z",
+    "updatedAt": "2025-01-10T06:27:29.189Z",
+    "__v": 0
+  },
+  {
+    "_id": "684a5fa98f32e891ae645892",
+    "name": "Naresh",
+    "email": "nareshprajapati9313@gmail.com",
+    "password": "$2a$10$8tB33snpZJMxobBdQ2/6NOa6vOon3C8D8Lwit0eLMG9njfhr6sNYO",
+    "phone": "9313198847",
+    "address": "Ahem",
+    "answer": "cricket",
+    "role": 0,
+    "createdAt": "2025-06-12T05:03:37.947Z",
+    "updatedAt": "2025-06-12T05:03:37.947Z",
+    "__v": 0
+  }
+]

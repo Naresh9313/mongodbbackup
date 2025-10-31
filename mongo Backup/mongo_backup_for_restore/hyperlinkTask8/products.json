@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "68d91097708b11d90bac05f6",
+    "name": "Apple",
+    "price": 120,
+    "description": "Fresh Apples",
+    "imageUrl": "apple.png",
+    "category": "68d91097708b11d90bac05ee",
+    "brand": "68d91097708b11d90bac05f3",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.850Z",
+    "updatedAt": "2025-09-28T10:40:23.850Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05f7",
+    "name": "Tomato",
+    "price": 40,
+    "description": "Fresh Tomatoes",
+    "imageUrl": "tomato.png",
+    "category": "68d91097708b11d90bac05ef",
+    "brand": "68d91097708b11d90bac05f2",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.851Z",
+    "updatedAt": "2025-09-28T10:40:23.851Z"
+  },
+  {
+    "_id": "68d91097708b11d90bac05f8",
+    "name": "Coke",
+    "price": 60,
+    "description": "Cold Drink",
+    "imageUrl": "coke.png",
+    "category": "68d91097708b11d90bac05f0",
+    "brand": "68d91097708b11d90bac05f4",
+    "__v": 0,
+    "createdAt": "2025-09-28T10:40:23.851Z",
+    "updatedAt": "2025-09-28T10:40:23.851Z"
+  }
+]

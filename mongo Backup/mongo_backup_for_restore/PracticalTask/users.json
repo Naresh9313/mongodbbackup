@@ -1,0 +1,111 @@
+[
+  {
+    "_id": "68da217503fb24ab199c81ff",
+    "fullName": "Naresh",
+    "email": "nareshprajapati9313@gmail.com",
+    "mobileNumber": "9876543277",
+    "password": "$2b$10$DrofCm9dFAUgfSPa4P0UE.QVmh3HBQNli80E9f6G4wgaC9eg2jQym",
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "n",
+    "favourites": [
+      "68d60a5f0814df6f1994e098"
+    ],
+    "createdAt": "2025-09-29T06:04:37.692Z",
+    "updatedAt": "2025-10-10T08:24:43.056Z",
+    "__v": 2,
+    "accessCode": "4948059",
+    "isVerified": false,
+    "role": "user",
+    "multipleSpecialist": [],
+    "notifications": true
+  },
+  {
+    "_id": "68da217803fb24ab199c8202",
+    "fullName": "Naresh Prajapati",
+    "email": "nareshprajapati9316@gmail.com",
+    "mobileNumber": "9876543210",
+    "password": "",
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "g",
+    "social_id": "social",
+    "favourites": [],
+    "createdAt": "2025-09-29T06:04:40.520Z",
+    "updatedAt": "2025-09-29T06:04:45.068Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e89e4e3f7363f874c53d7a",
+    "fullName": "Naresh",
+    "email": "nareshprajapati9390@gmail.com",
+    "mobileNumber": "9876543277",
+    "password": "$2b$10$gdfwzYRASTdrzX3BPLHFjOSyGIEY.Tr.4FGPYHCoaBH5Qgdz20NlS",
+    "loginStatus": "offline",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "n",
+    "favourites": [],
+    "createdAt": "2025-10-10T05:49:02.187Z",
+    "updatedAt": "2025-10-10T05:49:02.187Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e8d1eee477753aba085d04",
+    "fullName": "Naresh",
+    "email": "nareshprajapati9391@gmail.com",
+    "mobileNumber": "9876543277",
+    "password": "$2b$10$y1sHWiW1r0gKhODfRc37ieIsHunGX0drki3Ol9kbF1Myz/U4qbFNi",
+    "loginType": "n",
+    "role": "user",
+    "isVerified": false,
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "favourites": [
+      "68d60a5f0814df6f1994e098",
+      "68d61ff3f6260e171e154e9e"
+    ],
+    "createdAt": "2025-10-10T09:29:18.329Z",
+    "updatedAt": "2025-10-10T11:24:48.370Z",
+    "__v": 2
+  },
+  {
+    "_id": "68e8da916ae59182aa2a7475",
+    "fullName": "Naresh",
+    "email": "nareshprajapati93901@gmail.com",
+    "mobileNumber": "9876543277",
+    "password": "$2b$10$1Wl7TqsztrD59Bv22D2FieMwf73hMHZE74vihIh6mmGp1QvvNYCD2",
+    "loginType": "n",
+    "role": "user",
+    "isVerified": false,
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "favourites": [],
+    "createdAt": "2025-10-10T10:06:09.656Z",
+    "updatedAt": "2025-10-10T10:30:13.862Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e8ed85406ec52f5449dc2b",
+    "fullName": "Naresh",
+    "email": "nareshprajapati939@gmail.com",
+    "mobileNumber": "9876543277",
+    "password": "$2b$10$9iE89pJB9lx4sTAw1ZxKQ.AqG5knZC/GO73stA9wTu9pMUpOcDWBm",
+    "loginType": "n",
+    "role": "user",
+    "isVerified": false,
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "favourites": [
+      "68d61ff3f6260e171e154e98"
+    ],
+    "createdAt": "2025-10-10T11:27:01.294Z",
+    "updatedAt": "2025-10-10T11:30:08.357Z",
+    "__v": 1
+  }
+]

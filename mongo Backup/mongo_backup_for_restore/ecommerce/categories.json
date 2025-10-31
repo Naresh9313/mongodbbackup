@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "672892b6aea21dab4d11cc37",
+    "name": "Men",
+    "slug": "men",
+    "__v": 0
+  },
+  {
+    "_id": "67289313aea21dab4d11cc4e",
+    "name": "women",
+    "slug": "women",
+    "__v": 0
+  },
+  {
+    "_id": "67289320aea21dab4d11cc53",
+    "name": "children",
+    "slug": "children",
+    "__v": 0
+  }
+]

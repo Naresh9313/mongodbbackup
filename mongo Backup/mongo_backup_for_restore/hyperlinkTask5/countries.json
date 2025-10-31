@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "68da0e494c441e7b31fc72c3",
+    "name": "India",
+    "code": "IN",
+    "dial_code": "+91",
+    "flag": "🇮🇳",
+    "__v": 0,
+    "createdAt": "2025-09-29T04:42:49.678Z",
+    "updatedAt": "2025-09-29T04:42:49.678Z"
+  },
+  {
+    "_id": "68da0e494c441e7b31fc72c4",
+    "name": "United States",
+    "code": "US",
+    "dial_code": "+1",
+    "flag": "🇺🇸",
+    "__v": 0,
+    "createdAt": "2025-09-29T04:42:49.679Z",
+    "updatedAt": "2025-09-29T04:42:49.679Z"
+  },
+  {
+    "_id": "68da0e494c441e7b31fc72c5",
+    "name": "United Kingdom",
+    "code": "GB",
+    "dial_code": "+44",
+    "flag": "🇬🇧",
+    "__v": 0,
+    "createdAt": "2025-09-29T04:42:49.679Z",
+    "updatedAt": "2025-09-29T04:42:49.679Z"
+  },
+  {
+    "_id": "68da0e494c441e7b31fc72c6",
+    "name": "Canada",
+    "code": "CA",
+    "dial_code": "+1",
+    "flag": "🇨🇦",
+    "__v": 0,
+    "createdAt": "2025-09-29T04:42:49.679Z",
+    "updatedAt": "2025-09-29T04:42:49.679Z"
+  },
+  {
+    "_id": "68da0e494c441e7b31fc72c7",
+    "name": "Australia",
+    "code": "AU",
+    "dial_code": "+61",
+    "flag": "🇦🇺",
+    "__v": 0,
+    "createdAt": "2025-09-29T04:42:49.679Z",
+    "updatedAt": "2025-09-29T04:42:49.679Z"
+  }
+]

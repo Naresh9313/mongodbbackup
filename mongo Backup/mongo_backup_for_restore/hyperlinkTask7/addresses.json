@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "68da67bf146a70eb807b731c",
+    "user": "68da661df5e61dfba93e1ad8",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "street": "Paldi near central mall",
+    "pincode": "380007",
+    "createdAt": "2025-09-29T11:04:31.150Z",
+    "updatedAt": "2025-09-29T11:04:31.150Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da6f332fc509dd75ffc7aa",
+    "user": "68da661df5e61dfba93e1ad8",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "street": "Paldi near central mall",
+    "pincode": "380007",
+    "createdAt": "2025-09-29T11:36:19.107Z",
+    "updatedAt": "2025-09-29T11:36:19.107Z",
+    "__v": 0
+  }
+]

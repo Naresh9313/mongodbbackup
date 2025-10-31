@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "68e8ca1de50108b337a8510f",
+    "code": "TMY1960",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68e8d6390f7e27b60d602df6",
+    "code": "GJZ8444",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68e8dc6f4c784d802914d643",
+    "code": "XNM2352",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68e8f3df9310ed61b61b406a",
+    "code": "KCG7959",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68e8f5373b38152d4955bdac",
+    "code": "MJX6169",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ec8cf67fa03d09d6eee9ed",
+    "code": "HHX1879",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ec92c0277c09382b7562f9",
+    "code": "INQ5497",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ec98035b33d11587d53513",
+    "code": "QQM8847",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ec9ae1b0efcaf21a0027a4",
+    "code": "CPB3922",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ec9e6172d35b17259ae8d3",
+    "code": "RBI6678",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68ec9ea1d4caf7d4868603ea",
+    "code": "GAZ4199",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68ec9f2b3d32ab92600ade2f",
+    "code": "WBY2089",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68eca03984cad9bd2fbfda96",
+    "code": "UBJ7047",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68ecc03630f8953e4c833a70",
+    "code": "MBP2147",
+    "used": false,
+    "__v": 0
+  },
+  {
+    "_id": "68ecdaacd70a4926f7f6ea3c",
+    "code": "CFX4707",
+    "used": true,
+    "__v": 0
+  },
+  {
+    "_id": "68edd4a8236f1185bb372496",
+    "code": "ZRI8679",
+    "used": true,
+    "__v": 0
+  }
+]

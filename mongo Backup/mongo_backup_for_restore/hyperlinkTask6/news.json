@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "68d7d042880d60b1e232758f",
+    "title": "hello Update",
+    "description": "Important event happened today in the city...",
+    "category": "General",
+    "likes": [],
+    "likesCount": 0,
+    "commentCount": 1,
+    "createdAt": "2025-09-27T11:53:38.565Z",
+    "updatedAt": "2025-09-27T11:59:05.051Z",
+    "__v": 2
+  },
+  {
+    "_id": "68d7d0f2880d60b1e2327595",
+    "title": "hello Update",
+    "description": "Important event happened today in the city...",
+    "category": "General",
+    "likes": [],
+    "likesCount": 0,
+    "commentCount": 0,
+    "createdAt": "2025-09-27T11:56:34.828Z",
+    "updatedAt": "2025-09-27T11:56:34.828Z",
+    "__v": 0
+  }
+]

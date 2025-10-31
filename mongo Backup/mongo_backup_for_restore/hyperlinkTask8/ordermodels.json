@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "68d92b8a8a35390abe6f4c01",
+    "user": "68d4b91c98e689b31ce4bee1",
+    "products": [
+      {
+        "product": "68d91097708b11d90bac05f6",
+        "quantity": 2,
+        "subtotal": 240,
+        "_id": "68d92b8a8a35390abe6f4c02"
+      }
+    ],
+    "total": 240,
+    "status": "pending",
+    "createdAt": "2025-09-28T12:35:22.787Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da04f2439c4e65a84bf2bd",
+    "user": "68da01858b1f47f35f64b541",
+    "products": [
+      {
+        "product": "68d91097708b11d90bac05f6",
+        "quantity": 2,
+        "subtotal": 240,
+        "_id": "68da04f2439c4e65a84bf2be"
+      }
+    ],
+    "total": 240,
+    "status": "pending",
+    "createdAt": "2025-09-29T04:02:58.638Z",
+    "__v": 0
+  }
+]

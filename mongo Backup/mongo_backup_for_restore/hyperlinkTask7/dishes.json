@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "68da5808f1a9bb40bfa39c92",
+    "name": "Paneer Butter Masala",
+    "description": "Soft paneer cubes in creamy tomato gravy",
+    "price": 250,
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "category": "68da558cf1a9bb40bfa39c6f",
+    "imageUrl": "https://example.com/paneer.png",
+    "isAvailable": true,
+    "createdAt": "2025-09-29T09:57:28.894Z",
+    "updatedAt": "2025-09-29T09:57:28.894Z",
+    "__v": 0
+  },
+  {
+    "_id": "68da5818f1a9bb40bfa39c98",
+    "name": "palak panner Masala",
+    "description": "Soft paneer cubes in creamy tomato gravy",
+    "price": 250,
+    "chef": "68da54f3f1a9bb40bfa39c5f",
+    "category": "68da55bef1a9bb40bfa39c74",
+    "imageUrl": "https://example.com/paneer.png",
+    "isAvailable": true,
+    "createdAt": "2025-09-29T09:57:44.862Z",
+    "updatedAt": "2025-09-29T09:59:18.161Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "_id": "68da661df5e61dfba93e1ad8",
+    "name": "Naresh",
+    "email": "nareshprajapati9313@gmail.com",
+    "phoneNumber": 919313198847,
+    "password": "$2b$10$FPtXroDUzii8zjdFWaXepe7vhkgHZggvEVeabps30QxSM48YFCYVa",
+    "role": "user",
+    "loginStatus": "offline",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "n",
+    "addresses": [],
+    "createdAt": "2025-09-29T10:57:33.719Z",
+    "updatedAt": "2025-09-29T11:37:10.794Z",
+    "__v": 0,
+    "resetPasswordExpires": "2025-09-29T11:52:10.792Z",
+    "resetPasswordToken": "986105"
+  },
+  {
+    "_id": "68db51424a451f3f97991888",
+    "name": "dipesh",
+    "email": "dipesh@gmail.com",
+    "phoneNumber": 919313198847,
+    "password": "$2b$10$bEZrdNoKRmrKTFyeuM94M.I/VbS4AG3lfSisJaojmmtjTGYkatoWG",
+    "role": "chef",
+    "loginStatus": "online",
+    "status": "active",
+    "isDeleted": false,
+    "loginType": "n",
+    "addresses": [],
+    "createdAt": "2025-09-30T03:40:50.890Z",
+    "updatedAt": "2025-09-30T03:41:24.021Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "_id": "68edef542238298899a707d9",
+    "name": "Delhi",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:04.669Z",
+    "updatedAt": "2025-10-14T06:36:04.669Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef552238298899a70b2f",
+    "name": "Haryana",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:05.151Z",
+    "updatedAt": "2025-10-14T06:36:05.151Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef552238298899a7119b",
+    "name": "Punjab",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:05.840Z",
+    "updatedAt": "2025-10-14T06:36:05.840Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef562238298899a718d9",
+    "name": "Chandigarh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:06.519Z",
+    "updatedAt": "2025-10-14T06:36:06.519Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef562238298899a7191f",
+    "name": "Himachal Pradesh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:06.541Z",
+    "updatedAt": "2025-10-14T06:36:06.541Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef562238298899a71d2d",
+    "name": "Jammu & Kashmir",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:06.842Z",
+    "updatedAt": "2025-10-14T06:36:06.842Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef572238298899a72097",
+    "name": "Uttar Pradesh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:07.120Z",
+    "updatedAt": "2025-10-14T06:36:07.120Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef582238298899a738c7",
+    "name": "Uttaranchal",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:08.429Z",
+    "updatedAt": "2025-10-14T06:36:08.429Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef582238298899a73c79",
+    "name": "Rajasthan",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:08.621Z",
+    "updatedAt": "2025-10-14T06:36:08.621Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef592238298899a74d99",
+    "name": "Gujarat",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:09.721Z",
+    "updatedAt": "2025-10-14T06:36:09.721Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef5a2238298899a75dbf",
+    "name": "Daman & Diu",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:10.774Z",
+    "updatedAt": "2025-10-14T06:36:10.774Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef5a2238298899a75dcd",
+    "name": "Dadra & Nagar Haveli",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:10.777Z",
+    "updatedAt": "2025-10-14T06:36:10.777Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef5a2238298899a75dd9",
+    "name": "Maharashtra",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:10.780Z",
+    "updatedAt": "2025-10-14T06:36:10.780Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef612238298899a79259",
+    "name": "Goa",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:17.168Z",
+    "updatedAt": "2025-10-14T06:36:17.168Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef612238298899a7933b",
+    "name": "Madhya Pradesh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:17.231Z",
+    "updatedAt": "2025-10-14T06:36:17.231Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef622238298899a79dcb",
+    "name": "Chhattisgarh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:18.059Z",
+    "updatedAt": "2025-10-14T06:36:18.059Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef622238298899a7a0c1",
+    "name": "Bihar",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:18.303Z",
+    "updatedAt": "2025-10-14T06:36:18.303Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef632238298899a7afe7",
+    "name": "Andhra Pradesh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:19.637Z",
+    "updatedAt": "2025-10-14T06:36:19.637Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef662238298899a7ccf3",
+    "name": "Pondicherry",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:22.726Z",
+    "updatedAt": "2025-10-14T06:36:22.726Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef662238298899a7cd55",
+    "name": "Karnataka",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:22.766Z",
+    "updatedAt": "2025-10-14T06:36:22.766Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef692238298899a7e967",
+    "name": "Tamil Nadu",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:25.301Z",
+    "updatedAt": "2025-10-14T06:36:25.301Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef6c2238298899a809d3",
+    "name": "Kerala",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:28.445Z",
+    "updatedAt": "2025-10-14T06:36:28.445Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef702238298899a82faf",
+    "name": "Lakshdweep",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:32.055Z",
+    "updatedAt": "2025-10-14T06:36:32.055Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef702238298899a82fcf",
+    "name": "West Bengal",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:32.068Z",
+    "updatedAt": "2025-10-14T06:36:32.068Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef712238298899a84177",
+    "name": "Sikkim",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:33.621Z",
+    "updatedAt": "2025-10-14T06:36:33.621Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef712238298899a841cf",
+    "name": "Andaman Nicobar",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:33.642Z",
+    "updatedAt": "2025-10-14T06:36:33.642Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef712238298899a8420b",
+    "name": "Orissa",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:33.658Z",
+    "updatedAt": "2025-10-14T06:36:33.658Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef732238298899a84e27",
+    "name": "Assam",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:35.166Z",
+    "updatedAt": "2025-10-14T06:36:35.166Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a853bd",
+    "name": "Arunachal Pradesh",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.197Z",
+    "updatedAt": "2025-10-14T06:36:36.197Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a8543f",
+    "name": "Meghalaya",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.276Z",
+    "updatedAt": "2025-10-14T06:36:36.276Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a854e3",
+    "name": "Manipur",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.348Z",
+    "updatedAt": "2025-10-14T06:36:36.348Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a85579",
+    "name": "Mizoram",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.423Z",
+    "updatedAt": "2025-10-14T06:36:36.423Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a855f3",
+    "name": "Nagaland",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.480Z",
+    "updatedAt": "2025-10-14T06:36:36.480Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a85671",
+    "name": "Tripura",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.531Z",
+    "updatedAt": "2025-10-14T06:36:36.531Z",
+    "__v": 0
+  },
+  {
+    "_id": "68edef742238298899a85761",
+    "name": "Jharkhand",
+    "country": "68edef542238298899a707d7",
+    "createdAt": "2025-10-14T06:36:36.642Z",
+    "updatedAt": "2025-10-14T06:36:36.642Z",
+    "__v": 0
+  }
+]
